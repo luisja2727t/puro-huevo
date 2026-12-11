@@ -1,0 +1,43 @@
+{
+  "eyebrow": "NUESTRA HISTORIA",
+  "title": "Del campo a tu mesa, respetando el ritmo de la naturaleza",
+  "lead": "Creemos en una producción propia honesta, cercana y transparente, donde cada tipo nace del mismo cuidado diario por el entorno y la tradición rural.",
+  "sections": [
+    {
+      "id": "origen",
+      "eyebrow": "EL ORIGEN",
+      "title": "Un oficio arraigado en la tierra",
+      "paragraphs": [
+        "Puro Huevo nace del respeto por las cosas bien hechas y sin prisas. Entendemos la producción de huevos no como un proceso industrial más, sino como un compromiso cotidiano con el campo, la tierra y quienes valoran los alimentos auténticos.",
+        "Cada jornada comienza con atención directa, selección cuidadosa y el propósito de acercar a cada hogar un producto fresco, honesto y fiel a su origen."
+      ]
+    },
+    {
+      "id": "filosofia",
+      "eyebrow": "NUESTRA FILOSOFÍA",
+      "title": "Cuatro tipos, la misma frescura",
+      "paragraphs": [
+        "La naturaleza no produce piezas idénticas, y precisamente ahí reside su riqueza. Por eso clasificamos cuidadosamente nuestros huevos en cuatro tipos —AA, AAA, Jumbo y criollo— para que puedas elegir siempre la medida que mejor se adapta a tu cocina sin renunciar nunca al mismo origen.",
+        "Desde el desayuno sencillo de entre semana hasta la receta familiar del domingo, cuidamos cada paso desde la recogida hasta el momento en que llegan a tu mesa."
+      ]
+    }
+  ],
+  "values": [
+    {
+      "title": "Campo y naturaleza",
+      "description": "Trabajamos con respeto por el entorno natural, valorando el equilibrio rural y el cuidado responsable en cada etapa."
+    },
+    {
+      "title": "Producción propia",
+      "description": "Apostamos por una forma de producir consciente, limpia y coherente con nuestra identidad de marca."
+    },
+    {
+      "title": "Frescura y selección",
+      "description": "Seleccionamos manualmente cada tipo con atención al detalle para garantizar constancia, presencia y frescura."
+    },
+    {
+      "title": "Tradición y confianza",
+      "description": "Preferimos el trato directo, claro y sin artificios: información honesta, producto real y cercanía con cada cliente."
+    }
+  ]
+}

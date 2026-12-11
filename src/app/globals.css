@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* Puro Huevo · sistema de color */
+  --color-cacao: #3c1e11;
+  --color-cacao-2: #562f1a;
+  --color-cacao-deep: #2a140b;
+  --color-yema: #ffbc00;
+  --color-yema-2: #ffcc11;
+  --color-yema-ink: #8a4f00;
+  --color-crema: #faf7f2;
+  --color-crema-2: #f5efe4;
+  --color-ink: #2a1a10;
+  --color-muted: #6b5446;
+  --color-line: #ebe1d3;
+
+  /* Alias heredados (otras páginas) */
+  --color-cream: #faf7f2;
+  --color-forest: #3c1e11;
+
+  /* Una sola familia, como en el empaque: Montserrat */
+  --font-display: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-serif: "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-sans: "Montserrat", system-ui, -apple-system, sans-serif;
+
+  --animate-float: ph-float 6s ease-in-out infinite;
+  --animate-float-slow: ph-float 8s ease-in-out infinite;
+}
+
+@keyframes ph-float {
+  0%,
+  100% {
+    transform: translateY(0) rotate(var(--r, 0deg));
+  }
+  50% {
+    transform: translateY(-10px) rotate(var(--r, 0deg));
+  }
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-crema);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-editorial,
+  .font-display {
+    font-family: var(--font-display);
+    letter-spacing: -0.015em;
+  }
+
+
+  :focus-visible {
+    outline: 3px solid var(--color-yema);
+    outline-offset: 2px;
+  }
+}
+
+.eyebrow-label {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Corte diagonal tipo chevrón reutilizable */
+.ph-diagonal-yema {
+  clip-path: polygon(58% 0, 100% 0, 100% 100%, 42% 100%, 50% 52%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Montserrat sin cursiva cargada: evitamos itálicas sintéticas heredadas */
+.italic {
+  font-style: normal;
+}

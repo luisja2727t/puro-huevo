@@ -1,0 +1,232 @@
+[
+  {
+    "id": "presentacion-6",
+    "slug": "presentacion-6",
+    "size": "6",
+    "name": "Presentación x6",
+    "shortName": "x6",
+    "eyebrow": "PARA PROBAR",
+    "tagline": "Ideal para una persona.",
+    "summary": "Estuche de cartón con tapa: práctico, liviano y perfecto para la semana.",
+    "description": "Estuche de cartón con tapa: práctico, liviano y perfecto para la semana. Elige el tipo de huevo: AA para el día a día, AAA el favorito por su tamaño y yema dorada, o Jumbo, nuestra selección más grande. Todos recogidos a diario y revisados uno por uno.",
+    "culinaryUses": [
+      "AA: desayunos, pericos y recetas diarias",
+      "AAA: fritos, tortillas y repostería",
+      "Jumbo: panadería y platos donde el huevo es protagonista"
+    ],
+    "conservationTip": "Consérvalos en un lugar fresco y seco, lejos del sol directo. Si los refrigeras, mantenlos siempre en frío y no los laves antes de guardarlos.",
+    "weightReference": "Clasificación AA, AAA y Jumbo según NTC 1240",
+    "image": "/images/presentacion-6.png",
+    "imageAlt": "Presentación de 6 huevos rojos Puro Huevo",
+    "available": true,
+    "featured": true,
+    "sortOrder": 1,
+    "formats": [
+      {
+        "id": "p6-aa",
+        "label": "AA",
+        "units": 6,
+        "price": 5900,
+        "sku": "PH-6-AA"
+      },
+      {
+        "id": "p6-aaa",
+        "label": "AAA",
+        "units": 6,
+        "price": 6900,
+        "sku": "PH-6-AAA"
+      },
+      {
+        "id": "p6-jumbo",
+        "label": "Jumbo",
+        "units": 6,
+        "price": 8400,
+        "sku": "PH-6-JUMBO"
+      }
+    ],
+    "theme": {
+      "surfaceBg": "#FFFFFF",
+      "accentColor": "#FFBC00",
+      "badgeBg": "#3C1E11",
+      "badgeText": "#FFFFFF",
+      "darkSurface": false
+    },
+    "seo": {
+      "title": "Presentación x6 · Puro Huevo",
+      "description": "Presentación x6 de huevos frescos AA, AAA o Jumbo con envío en Colombia."
+    }
+  },
+  {
+    "id": "presentacion-12",
+    "slug": "presentacion-12",
+    "size": "12",
+    "name": "Presentación x12",
+    "shortName": "x12",
+    "eyebrow": "LA DOCENA",
+    "tagline": "El clásico de la casa.",
+    "summary": "Una docena protegida en estuche cerrado para el desayuno de toda la familia.",
+    "description": "Una docena protegida en estuche cerrado para el desayuno de toda la familia. Elige el tipo de huevo: AA para el día a día, AAA el favorito por su tamaño y yema dorada, o Jumbo, nuestra selección más grande. Todos recogidos a diario y revisados uno por uno.",
+    "culinaryUses": [
+      "AA: desayunos, pericos y recetas diarias",
+      "AAA: fritos, tortillas y repostería",
+      "Jumbo: panadería y platos donde el huevo es protagonista"
+    ],
+    "conservationTip": "Consérvalos en un lugar fresco y seco, lejos del sol directo. Si los refrigeras, mantenlos siempre en frío y no los laves antes de guardarlos.",
+    "weightReference": "Clasificación AA, AAA y Jumbo según NTC 1240",
+    "image": "/images/presentacion-12.png",
+    "imageAlt": "Presentación de 12 huevos rojos Puro Huevo",
+    "available": true,
+    "featured": true,
+    "sortOrder": 2,
+    "formats": [
+      {
+        "id": "p12-aa",
+        "label": "AA",
+        "units": 12,
+        "price": 10900,
+        "sku": "PH-12-AA"
+      },
+      {
+        "id": "p12-aaa",
+        "label": "AAA",
+        "units": 12,
+        "price": 12900,
+        "sku": "PH-12-AAA"
+      },
+      {
+        "id": "p12-jumbo",
+        "label": "Jumbo",
+        "units": 12,
+        "price": 15900,
+        "sku": "PH-12-JUMBO"
+      }
+    ],
+    "theme": {
+      "surfaceBg": "#FFFFFF",
+      "accentColor": "#FFBC00",
+      "badgeBg": "#3C1E11",
+      "badgeText": "#FFFFFF",
+      "darkSurface": false
+    },
+    "seo": {
+      "title": "Presentación x12 · Puro Huevo",
+      "description": "Presentación x12 de huevos frescos AA, AAA o Jumbo con envío en Colombia."
+    },
+    "badge": "Más vendido"
+  },
+  {
+    "id": "presentacion-24",
+    "slug": "presentacion-24",
+    "size": "24",
+    "name": "Presentación x24",
+    "shortName": "x24",
+    "eyebrow": "FAMILIA GRANDE",
+    "tagline": "Rinde toda la quincena.",
+    "summary": "Bandeja de 24 con etiqueta Puro Huevo: más huevos, mejor precio por unidad.",
+    "description": "Bandeja de 24 con etiqueta Puro Huevo: más huevos, mejor precio por unidad. Elige el tipo de huevo: AA para el día a día, AAA el favorito por su tamaño y yema dorada, o Jumbo, nuestra selección más grande. Todos recogidos a diario y revisados uno por uno.",
+    "culinaryUses": [
+      "AA: desayunos, pericos y recetas diarias",
+      "AAA: fritos, tortillas y repostería",
+      "Jumbo: panadería y platos donde el huevo es protagonista"
+    ],
+    "conservationTip": "Consérvalos en un lugar fresco y seco, lejos del sol directo. Si los refrigeras, mantenlos siempre en frío y no los laves antes de guardarlos.",
+    "weightReference": "Clasificación AA, AAA y Jumbo según NTC 1240",
+    "image": "/images/presentacion-24.png",
+    "imageAlt": "Presentación de 24 huevos rojos Puro Huevo",
+    "available": true,
+    "featured": true,
+    "sortOrder": 3,
+    "formats": [
+      {
+        "id": "p24-aa",
+        "label": "AA",
+        "units": 24,
+        "price": 20900,
+        "sku": "PH-24-AA"
+      },
+      {
+        "id": "p24-aaa",
+        "label": "AAA",
+        "units": 24,
+        "price": 24900,
+        "sku": "PH-24-AAA"
+      },
+      {
+        "id": "p24-jumbo",
+        "label": "Jumbo",
+        "units": 24,
+        "price": 30900,
+        "sku": "PH-24-JUMBO"
+      }
+    ],
+    "theme": {
+      "surfaceBg": "#FFFFFF",
+      "accentColor": "#FFBC00",
+      "badgeBg": "#3C1E11",
+      "badgeText": "#FFFFFF",
+      "darkSurface": false
+    },
+    "seo": {
+      "title": "Presentación x24 · Puro Huevo",
+      "description": "Presentación x24 de huevos frescos AA, AAA o Jumbo con envío en Colombia."
+    }
+  },
+  {
+    "id": "presentacion-30",
+    "slug": "presentacion-30",
+    "size": "30",
+    "name": "Cubeta x30",
+    "shortName": "x30",
+    "eyebrow": "AHORRO MÁXIMO",
+    "tagline": "El mejor precio por huevo.",
+    "summary": "La cubeta tradicional para hogares numerosos, tiendas y negocios.",
+    "description": "La cubeta tradicional para hogares numerosos, tiendas y negocios. Elige el tipo de huevo: AA para el día a día, AAA el favorito por su tamaño y yema dorada, o Jumbo, nuestra selección más grande. Todos recogidos a diario y revisados uno por uno.",
+    "culinaryUses": [
+      "AA: desayunos, pericos y recetas diarias",
+      "AAA: fritos, tortillas y repostería",
+      "Jumbo: panadería y platos donde el huevo es protagonista"
+    ],
+    "conservationTip": "Consérvalos en un lugar fresco y seco, lejos del sol directo. Si los refrigeras, mantenlos siempre en frío y no los laves antes de guardarlos.",
+    "weightReference": "Clasificación AA, AAA y Jumbo según NTC 1240",
+    "image": "/images/presentacion-30.png",
+    "imageAlt": "Presentación de 30 huevos rojos Puro Huevo",
+    "available": true,
+    "featured": true,
+    "sortOrder": 4,
+    "formats": [
+      {
+        "id": "p30-aa",
+        "label": "AA",
+        "units": 30,
+        "price": 24900,
+        "sku": "PH-30-AA"
+      },
+      {
+        "id": "p30-aaa",
+        "label": "AAA",
+        "units": 30,
+        "price": 29900,
+        "sku": "PH-30-AAA"
+      },
+      {
+        "id": "p30-jumbo",
+        "label": "Jumbo",
+        "units": 30,
+        "price": 36900,
+        "sku": "PH-30-JUMBO"
+      }
+    ],
+    "theme": {
+      "surfaceBg": "#FFFFFF",
+      "accentColor": "#FFBC00",
+      "badgeBg": "#3C1E11",
+      "badgeText": "#FFFFFF",
+      "darkSurface": false
+    },
+    "seo": {
+      "title": "Cubeta x30 · Puro Huevo",
+      "description": "Cubeta x30 de huevos frescos AA, AAA o Jumbo con envío en Colombia."
+    },
+    "badge": "Ahorro familiar"
+  }
+]

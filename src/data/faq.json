@@ -1,0 +1,50 @@
+[
+  {
+    "id": "faq-entrega-tiempos",
+    "category": "Pedidos y entregas",
+    "question": "¿En cuánto tiempo llega mi pedido?",
+    "answer": "En la ciudad y municipios cercanos entregamos en 24 horas hábiles si haces tu pedido antes de las 2:00 p. m. Para otras ciudades de Colombia el tiempo es de 2 a 4 días hábiles según la transportadora. Te confirmamos la fecha exacta por WhatsApp al validar tu pedido."
+  },
+  {
+    "id": "faq-entrega-cobertura",
+    "category": "Pedidos y entregas",
+    "question": "¿Hacen envíos a toda Colombia?",
+    "answer": "Sí. Tenemos reparto propio en nuestra zona de cobertura y despachamos a otras ciudades con transportadoras aliadas en empaque reforzado. Escríbenos con tu ciudad y te damos el costo de envío al instante."
+  },
+  {
+    "id": "faq-huevos-rotos",
+    "category": "Garantía",
+    "question": "¿Qué pasa si llegan huevos rotos?",
+    "answer": "Te los reponemos sin costo. Envíanos una foto por WhatsApp dentro de las 24 horas siguientes a la entrega y repondremos las unidades afectadas en tu próximo pedido o te devolvemos su valor."
+  },
+  {
+    "id": "faq-pagos",
+    "category": "Pagos",
+    "question": "¿Qué métodos de pago aceptan?",
+    "answer": "Aceptamos transferencia bancaria, Nequi, Daviplata, pago contra entrega en efectivo (en nuestra zona de reparto) y pago con tarjeta mediante enlace de pago seguro."
+  },
+  {
+    "id": "faq-frescura",
+    "category": "Calidad",
+    "question": "¿Qué tan frescos son los huevos?",
+    "answer": "Recogemos todos los días. Cada cubeta sale de la granja con máximo 48 horas desde la recolección y lleva la fecha de empaque para que tú mismo lo compruebes."
+  },
+  {
+    "id": "faq-tipos",
+    "category": "Calidad",
+    "question": "¿Cuál es la diferencia entre AA, AAA y Jumbo?",
+    "answer": "Se diferencian por el peso del huevo según la norma colombiana NTC 1240: el AAA es más grande que el AA, y el Jumbo es nuestra selección de mayor tamaño. Los tres vienen de la misma recolección diaria."
+  },
+  {
+    "id": "faq-mayoristas",
+    "category": "Mayoristas",
+    "question": "¿Venden al por mayor a restaurantes y panaderías?",
+    "answer": "Sí. Tenemos precios por volumen desde 10 cubetas x30, suministro programado semanal y facturación electrónica. Solicita tu cotización y un asesor te responde el mismo día."
+  },
+  {
+    "id": "faq-conservacion",
+    "category": "Conservación",
+    "question": "¿Cómo conservo los huevos en casa?",
+    "answer": "Guárdalos en su cubeta, en un lugar fresco y seco o en la nevera (en un estante interior, no en la puerta). No los laves antes de guardarlos: la cáscara tiene una capa natural que los protege."
+  }
+]

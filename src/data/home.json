@@ -1,0 +1,17 @@
+{
+  "_nota": "Cifras de la sección 'Nuestra granja'. Son de EJEMPLO: reemplázalas por datos reales antes de publicar.",
+  "stats": [
+    {
+      "value": "24 h",
+      "label": "máximo desde la recolección hasta tu cubeta"
+    },
+    {
+      "value": "100%",
+      "label": "huevos revisados al trasluz, uno por uno"
+    },
+    {
+      "value": "+30",
+      "label": "negocios abastecidos cada semana"
+    }
+  ]
+}

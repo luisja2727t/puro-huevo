@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 152" fill="none" role="img" aria-label="Logotipo Huevos de Campo · Producción Orgánica">
+  <defs>
+    <clipPath id="egg-crest-clip">
+      <path d="M60 6C35 6 16 48 16 90C16 124 35.5 144 60 144C84.5 144 104 124 104 90C104 48 85 6 60 6Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Cream Egg Interior -->
+  <path d="M60 6C35 6 16 48 16 90C16 124 35.5 144 60 144C84.5 144 104 124 104 90C104 48 85 6 60 6Z" fill="#FAF7F0" />
+
+  <g clip-path="url(#egg-crest-clip)">
+    <!-- Wheat stalks arching on the left & top -->
+    <path d="M35 110C30 82 35 47 55 21" stroke="#C5A35D" stroke-width="2.2" stroke-linecap="round" />
+    <ellipse cx="42" cy="31" rx="3.2" ry="6" transform="rotate(-24 42 31)" fill="#C5A35D" />
+    <ellipse cx="52" cy="24" rx="3.2" ry="6" transform="rotate(18 52 24)" fill="#C5A35D" />
+    <ellipse cx="36" cy="43" rx="3.2" ry="6" transform="rotate(-28 36 43)" fill="#C5A35D" />
+    <ellipse cx="47" cy="38" rx="3.2" ry="6" transform="rotate(20 47 38)" fill="#C5A35D" />
+    <ellipse cx="32" cy="56" rx="3.2" ry="6" transform="rotate(-24 32 56)" fill="#C5A35D" />
+    <ellipse cx="43" cy="52" rx="3.2" ry="6" transform="rotate(22 43 52)" fill="#C5A35D" />
+    <ellipse cx="31" cy="70" rx="3" ry="5.5" transform="rotate(-18 31 70)" fill="#C5A35D" />
+
+    <!-- Olive leaves on top-right & lower-right -->
+    <path d="M89 108C96 86 94 56 76 34" stroke="#6B8E3D" stroke-width="2.2" stroke-linecap="round" />
+    <ellipse cx="80" cy="43" rx="3.5" ry="7.2" transform="rotate(34 80 43)" fill="#6B8E3D" />
+    <ellipse cx="90" cy="57" rx="3.5" ry="7.2" transform="rotate(-22 90 57)" fill="#6B8E3D" />
+    <ellipse cx="86" cy="75" rx="3.5" ry="7.2" transform="rotate(28 86 75)" fill="#6B8E3D" />
+    <ellipse cx="96" cy="87" rx="3.5" ry="7" transform="rotate(-16 96 87)" fill="#6B8E3D" />
+
+    <!-- Olive sprig left foreground -->
+    <path d="M22 86C26 98 32 108 42 114" stroke="#6B8E3D" stroke-width="2.2" stroke-linecap="round" />
+    <ellipse cx="26" cy="95" rx="3.2" ry="6.5" transform="rotate(-35 26 95)" fill="#6B8E3D" />
+    <ellipse cx="34" cy="106" rx="3.2" ry="6.5" transform="rotate(-55 34 106)" fill="#6B8E3D" />
+
+    <!-- Hen silhouette facing right (cream body, forest outline) -->
+    <path
+      d="M34 91C32 82 28 73 27 65C32 68 38 74 42 79C48 75 56 73 63 72C67 66 71 58 72 52C72.5 48 75 45 78.5 45C80 42 82.5 42 83.5 45C85.5 43.5 87.5 45 87 48C89.5 49 91.5 50.5 92.5 52C90.5 53 88.5 53.5 87 54C86.5 59 83.5 64 81.5 70C80 77 79 87 74 95C69 102 60 107 49 107C41 107 36 101 34 91Z"
+      fill="#FAF7F0"
+      stroke="#214024"
+      stroke-width="2.8"
+      stroke-linejoin="round"
+    />
+    <!-- Wing & feather details -->
+    <path d="M46 84C53 84 61 81 67 77C66 86 58 94 48 94" stroke="#214024" stroke-width="2.1" stroke-linecap="round" />
+    <path d="M49 89C55 89 61 86 65 82" stroke="#214024" stroke-width="1.8" stroke-linecap="round" />
+    <!-- Eye -->
+    <circle cx="81.5" cy="50.5" r="1.6" fill="#214024" />
+    <!-- Legs -->
+    <path d="M55 106L55 117M64 105L65 116" stroke="#214024" stroke-width="2.3" stroke-linecap="round" />
+
+    <!-- Terraced Countryside Hills (Olive green left, Earth brown right) -->
+    <path d="M12 117C30 109 50 113 74 128L74 148L12 148Z" fill="#6E8E3D" />
+    <path d="M16 125C33 118 50 121 67 132" stroke="#FAF7F0" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round" />
+    <path d="M18 133C34 127 49 130 64 139" stroke="#FAF7F0" stroke-width="1.6" stroke-opacity="0.7" stroke-linecap="round" />
+
+    <path d="M52 132C70 116 90 112 108 118L108 148L52 148Z" fill="#8A6540" />
+    <path d="M62 135C76 123 92 120 106 125" stroke="#FAF7F0" stroke-width="1.6" stroke-opacity="0.65" stroke-linecap="round" />
+    <path d="M70 142C82 132 95 130 106 134" stroke="#FAF7F0" stroke-width="1.6" stroke-opacity="0.65" stroke-linecap="round" />
+  </g>
+
+  <!-- Crisp Forest Green Egg Crest Outline -->
+  <path
+    d="M60 6C35 6 16 48 16 90C16 124 35.5 144 60 144C84.5 144 104 124 104 90C104 48 85 6 60 6Z"
+    stroke="#214024"
+    stroke-width="3.6"
+  />
+</svg>
